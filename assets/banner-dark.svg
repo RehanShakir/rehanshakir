@@ -1,17 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-label="Rehan Shakir, full-stack engineer and product builder" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-label="Rehan Shakir, full-stack engineer and product builder: AI automation, web and mobile, IoT, AI" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
 <defs>
 <linearGradient id="b" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#111a2e"/></linearGradient>
-<linearGradient id="g" x1="850" y1="82" x2="1112" y2="238" gradientUnits="userSpaceOnUse"><stop stop-color="#58a6ff"/><stop offset="1" stop-color="#3fb950"/></linearGradient>
+<linearGradient id="g" x1="775" y1="137" x2="1062" y2="250" gradientUnits="userSpaceOnUse"><stop stop-color="#58a6ff"/><stop offset="1" stop-color="#3fb950"/></linearGradient>
+<linearGradient id="hl" x1="774" y1="38" x2="1086" y2="102" gradientUnits="userSpaceOnUse"><stop stop-color="#0969da"/><stop offset="1" stop-color="#1a7f37"/></linearGradient>
 <pattern id="p" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#58a6ff" stroke-opacity="0.07"/></pattern>
 <clipPath id="c"><rect width="1200" height="320" rx="20"/></clipPath>
 </defs>
-<style>.f{animation:d 3.200s linear infinite}@keyframes d{from{stroke-dashoffset:174}to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.f{animation:none}}</style>
+<style>.f{animation:d 3.200s linear infinite}@keyframes d{from{stroke-dashoffset:174}to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.f{animation:none}}.gl{animation:p 3s ease-in-out infinite}@keyframes p{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.gl{animation:none}}</style>
 <g clip-path="url(#c)"><rect width="1200" height="320" fill="url(#b)"/><rect width="1200" height="320" fill="url(#p)"/></g>
 <rect x=".75" y=".75" width="1198.500" height="318.500" rx="19.250" stroke="#30363d" stroke-width="1.500"/>
 <text x="64" y="150" font-size="76" font-weight="700" letter-spacing="-2" fill="#f0f6fc">Rehan Shakir</text>
 <text x="64" y="200" font-size="32" font-weight="600" fill="#58a6ff">Full-Stack Engineer &amp; Product Builder</text>
 <text x="64" y="240" font-size="24" fill="#9da7b3">I take products from zero to launch.</text>
-<path d="M980 160L850 82" stroke="#30435f" stroke-width="2"/><path class="f" d="M980 160L850 82" stroke="url(#g)" stroke-width="2.500" stroke-linecap="round" stroke-dasharray="14 160"/><path d="M980 160L1112 82" stroke="#30435f" stroke-width="2"/><path class="f" d="M980 160L1112 82" stroke="url(#g)" stroke-width="2.500" stroke-linecap="round" stroke-dasharray="14 160"/><path d="M980 160L850 238" stroke="#30435f" stroke-width="2"/><path class="f" d="M980 160L850 238" stroke="url(#g)" stroke-width="2.500" stroke-linecap="round" stroke-dasharray="14 160"/><path d="M980 160L1112 238" stroke="#30435f" stroke-width="2"/><path class="f" d="M980 160L1112 238" stroke="url(#g)" stroke-width="2.500" stroke-linecap="round" stroke-dasharray="14 160"/>
-<circle cx="980" cy="160" r="37" fill="#0b1220" stroke="url(#g)" stroke-width="3"/><text x="980" y="168" text-anchor="middle" font-size="24" font-weight="700" fill="#f0f6fc">RS</text>
-<rect x="798" y="58" width="104" height="48" rx="12" fill="#0b1220" stroke="#30363d" stroke-width="1.500"/><text x="850" y="88" text-anchor="middle" font-size="17" font-weight="600" fill="#c9d1d9">Web</text><rect x="1060" y="58" width="104" height="48" rx="12" fill="#0b1220" stroke="#30363d" stroke-width="1.500"/><text x="1112" y="88" text-anchor="middle" font-size="17" font-weight="600" fill="#c9d1d9">Mobile</text><rect x="798" y="214" width="104" height="48" rx="12" fill="#0b1220" stroke="#30363d" stroke-width="1.500"/><text x="850" y="244" text-anchor="middle" font-size="17" font-weight="600" fill="#c9d1d9">IoT</text><rect x="1060" y="214" width="104" height="48" rx="12" fill="#0b1220" stroke="#30363d" stroke-width="1.500"/><text x="1112" y="244" text-anchor="middle" font-size="17" font-weight="600" fill="#c9d1d9">AI</text>
+<g transform="translate(-20 0)">
+<path d="M930 170L764 250" stroke="#30435f" stroke-width="2"/><path class="f" d="M930 170L764 250" stroke="url(#g)" stroke-width="2.500" stroke-linecap="round" stroke-dasharray="14 160"/>
+<path d="M930 170L930 250" stroke="#30435f" stroke-width="2"/><path class="f" d="M930 170L930 250" stroke="url(#g)" stroke-width="2.500" stroke-linecap="round" stroke-dasharray="14 160"/>
+<path d="M930 170L1096 250" stroke="#30435f" stroke-width="2"/><path class="f" d="M930 170L1096 250" stroke="url(#g)" stroke-width="2.500" stroke-linecap="round" stroke-dasharray="14 160"/>
+<path d="M930 170V70" stroke="url(#hl)" stroke-width="4"/>
+<circle cx="930" cy="170" r="33" fill="#0b1220" stroke="url(#g)" stroke-width="3"/><text x="930" y="178" text-anchor="middle" font-size="22" font-weight="700" fill="#f0f6fc">RS</text>
+<rect x="690" y="226" width="148" height="48" rx="12" fill="#0b1220" stroke="#30363d" stroke-width="1.500"/><text x="764" y="257" text-anchor="middle" font-size="19" font-weight="600" fill="#c9d1d9">Web &amp; Mobile</text>
+<rect x="856" y="226" width="148" height="48" rx="12" fill="#0b1220" stroke="#30363d" stroke-width="1.500"/><text x="930" y="257" text-anchor="middle" font-size="19" font-weight="600" fill="#c9d1d9">IoT</text>
+<rect x="1022" y="226" width="148" height="48" rx="12" fill="#0b1220" stroke="#30363d" stroke-width="1.500"/><text x="1096" y="257" text-anchor="middle" font-size="19" font-weight="600" fill="#c9d1d9">AI</text>
+<rect class="gl" x="764" y="28" width="332" height="84" rx="24" fill="#388bfd" fill-opacity=".32"/>
+<rect x="774" y="38" width="312" height="64" rx="16" fill="url(#hl)"/><path d="M812 52C813.500 63 818 67.500 829 70C818 72.500 813.500 77 812 88C810.500 77 806 72.500 795 70C806 67.500 810.500 63 812 52Z" fill="#fff"/><text x="952" y="80" text-anchor="middle" font-size="29" font-weight="700" fill="#fff">AI Automation</text>
+</g>
 </svg>
