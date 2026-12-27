@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-label="Rehan Shakir, full-stack engineer and product builder" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs>
+<linearGradient id="b" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#eaf2ff"/></linearGradient>
+<linearGradient id="g" x1="850" y1="82" x2="1112" y2="238" gradientUnits="userSpaceOnUse"><stop stop-color="#0969da"/><stop offset="1" stop-color="#1a7f37"/></linearGradient>
+<pattern id="p" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#0969da" stroke-opacity="0.06"/></pattern>
+<clipPath id="c"><rect width="1200" height="320" rx="20"/></clipPath>
+</defs>
+<style>.f{animation:d 3.200s linear infinite}@keyframes d{from{stroke-dashoffset:174}to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.f{animation:none}}</style>
+<g clip-path="url(#c)"><rect width="1200" height="320" fill="url(#b)"/><rect width="1200" height="320" fill="url(#p)"/></g>
+<rect x=".75" y=".75" width="1198.500" height="318.500" rx="19.250" stroke="#d0d7de" stroke-width="1.500"/>
+<text x="64" y="150" font-size="76" font-weight="700" letter-spacing="-2" fill="#1f2328">Rehan Shakir</text>
+<text x="64" y="200" font-size="32" font-weight="600" fill="#0969da">Full-Stack Engineer &amp; Product Builder</text>
+<text x="64" y="240" font-size="24" fill="#59636e">I take products from zero to launch.</text>
+<path d="M980 160L850 82" stroke="#b6cbe6" stroke-width="2"/><path class="f" d="M980 160L850 82" stroke="url(#g)" stroke-width="2.500" stroke-linecap="round" stroke-dasharray="14 160"/><path d="M980 160L1112 82" stroke="#b6cbe6" stroke-width="2"/><path class="f" d="M980 160L1112 82" stroke="url(#g)" stroke-width="2.500" stroke-linecap="round" stroke-dasharray="14 160"/><path d="M980 160L850 238" stroke="#b6cbe6" stroke-width="2"/><path class="f" d="M980 160L850 238" stroke="url(#g)" stroke-width="2.500" stroke-linecap="round" stroke-dasharray="14 160"/><path d="M980 160L1112 238" stroke="#b6cbe6" stroke-width="2"/><path class="f" d="M980 160L1112 238" stroke="url(#g)" stroke-width="2.500" stroke-linecap="round" stroke-dasharray="14 160"/>
+<circle cx="980" cy="160" r="37" fill="#ffffff" stroke="url(#g)" stroke-width="3"/><text x="980" y="168" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2328">RS</text>
+<rect x="798" y="58" width="104" height="48" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.500"/><text x="850" y="88" text-anchor="middle" font-size="17" font-weight="600" fill="#1f2328">Web</text><rect x="1060" y="58" width="104" height="48" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.500"/><text x="1112" y="88" text-anchor="middle" font-size="17" font-weight="600" fill="#1f2328">Mobile</text><rect x="798" y="214" width="104" height="48" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.500"/><text x="850" y="244" text-anchor="middle" font-size="17" font-weight="600" fill="#1f2328">IoT</text><rect x="1060" y="214" width="104" height="48" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.500"/><text x="1112" y="244" text-anchor="middle" font-size="17" font-weight="600" fill="#1f2328">AI</text>
+</svg>
